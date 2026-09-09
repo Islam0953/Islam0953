@@ -24,6 +24,17 @@ dreamina.capcut.com · ByteDance · **бесплатные ежедневные 
 
 Seedance также встроен в CapCut: Media → AI Media → AI Video → модель Dreamina Seedance.
 
+### ⚠️ Не нажимать «API»
+
+Ссылка API на сайте Dreamina уводит на **console.byteplus.com** — корпоративную
+облачную платформу ByteDance для разработчиков. Там нет визуального выбора из
+вариантов генерации, и биллинг посекундный вместо бесплатных дневных кредитов.
+Нам туда не надо.
+
+Правильный вход: корень **dreamina.capcut.com** → блок **Video Generation** →
+**Generate** → поле **Text Prompt**, рядом **Motion**. Референсы — режим
+**Image to Video**.
+
 ## 2. ElevenLabs — голос
 
 elevenlabs.io
